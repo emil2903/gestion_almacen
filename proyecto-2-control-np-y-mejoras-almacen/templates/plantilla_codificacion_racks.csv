@@ -1,0 +1,151 @@
+Codigo_Ubicacion,Pasillo,Lado,Cuerpo,Nivel,Uso_Sugerido,Color_Etiqueta
+PSJ1-I-01-1,PSJ1,I,01,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ1-I-01-2,PSJ1,I,01,2,Picking alcance medio,Amarillo
+PSJ1-I-01-3,PSJ1,I,01,3,Reserva / Pallet cerrado,Naranja
+PSJ1-I-02-1,PSJ1,I,02,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ1-I-02-2,PSJ1,I,02,2,Picking alcance medio,Amarillo
+PSJ1-I-02-3,PSJ1,I,02,3,Reserva / Pallet cerrado,Naranja
+PSJ1-I-03-1,PSJ1,I,03,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ1-I-03-2,PSJ1,I,03,2,Picking alcance medio,Amarillo
+PSJ1-I-03-3,PSJ1,I,03,3,Reserva / Pallet cerrado,Naranja
+PSJ1-I-04-1,PSJ1,I,04,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ1-I-04-2,PSJ1,I,04,2,Picking alcance medio,Amarillo
+PSJ1-I-04-3,PSJ1,I,04,3,Reserva / Pallet cerrado,Naranja
+PSJ1-I-05-1,PSJ1,I,05,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ1-I-05-2,PSJ1,I,05,2,Picking alcance medio,Amarillo
+PSJ1-I-05-3,PSJ1,I,05,3,Reserva / Pallet cerrado,Naranja
+PSJ1-D-01-1,PSJ1,D,01,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ1-D-01-2,PSJ1,D,01,2,Picking alcance medio,Amarillo
+PSJ1-D-01-3,PSJ1,D,01,3,Reserva / Pallet cerrado,Naranja
+PSJ1-D-01-4,PSJ1,D,01,4,Reserva superior / Baja rotacion,Azul/Rojo
+PSJ1-D-02-1,PSJ1,D,02,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ1-D-02-2,PSJ1,D,02,2,Picking alcance medio,Amarillo
+PSJ1-D-02-3,PSJ1,D,02,3,Reserva / Pallet cerrado,Naranja
+PSJ1-D-02-4,PSJ1,D,02,4,Reserva superior / Baja rotacion,Azul/Rojo
+PSJ1-D-03-1,PSJ1,D,03,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ1-D-03-2,PSJ1,D,03,2,Picking alcance medio,Amarillo
+PSJ1-D-03-3,PSJ1,D,03,3,Reserva / Pallet cerrado,Naranja
+PSJ1-D-03-4,PSJ1,D,03,4,Reserva superior / Baja rotacion,Azul/Rojo
+PSJ1-D-04-1,PSJ1,D,04,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ1-D-04-2,PSJ1,D,04,2,Picking alcance medio,Amarillo
+PSJ1-D-04-3,PSJ1,D,04,3,Reserva / Pallet cerrado,Naranja
+PSJ1-D-04-4,PSJ1,D,04,4,Reserva superior / Baja rotacion,Azul/Rojo
+PSJ1-D-05-1,PSJ1,D,05,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ1-D-05-2,PSJ1,D,05,2,Picking alcance medio,Amarillo
+PSJ1-D-05-3,PSJ1,D,05,3,Reserva / Pallet cerrado,Naranja
+PSJ1-D-05-4,PSJ1,D,05,4,Reserva superior / Baja rotacion,Azul/Rojo
+PSJ2-I-01-1,PSJ2,I,01,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ2-I-01-2,PSJ2,I,01,2,Picking alcance medio,Amarillo
+PSJ2-I-01-3,PSJ2,I,01,3,Reserva / Pallet cerrado,Naranja
+PSJ2-I-01-4,PSJ2,I,01,4,Reserva superior / Baja rotacion,Azul/Rojo
+PSJ2-I-02-1,PSJ2,I,02,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ2-I-02-2,PSJ2,I,02,2,Picking alcance medio,Amarillo
+PSJ2-I-02-3,PSJ2,I,02,3,Reserva / Pallet cerrado,Naranja
+PSJ2-I-02-4,PSJ2,I,02,4,Reserva superior / Baja rotacion,Azul/Rojo
+PSJ2-I-03-1,PSJ2,I,03,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ2-I-03-2,PSJ2,I,03,2,Picking alcance medio,Amarillo
+PSJ2-I-03-3,PSJ2,I,03,3,Reserva / Pallet cerrado,Naranja
+PSJ2-I-03-4,PSJ2,I,03,4,Reserva superior / Baja rotacion,Azul/Rojo
+PSJ2-I-04-1,PSJ2,I,04,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ2-I-04-2,PSJ2,I,04,2,Picking alcance medio,Amarillo
+PSJ2-I-04-3,PSJ2,I,04,3,Reserva / Pallet cerrado,Naranja
+PSJ2-I-04-4,PSJ2,I,04,4,Reserva superior / Baja rotacion,Azul/Rojo
+PSJ2-I-05-1,PSJ2,I,05,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ2-I-05-2,PSJ2,I,05,2,Picking alcance medio,Amarillo
+PSJ2-I-05-3,PSJ2,I,05,3,Reserva / Pallet cerrado,Naranja
+PSJ2-I-05-4,PSJ2,I,05,4,Reserva superior / Baja rotacion,Azul/Rojo
+PSJ2-D-01-1,PSJ2,D,01,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ2-D-01-2,PSJ2,D,01,2,Picking alcance medio,Amarillo
+PSJ2-D-01-3,PSJ2,D,01,3,Reserva / Pallet cerrado,Naranja
+PSJ2-D-01-4,PSJ2,D,01,4,Reserva superior / Baja rotacion,Azul/Rojo
+PSJ2-D-02-1,PSJ2,D,02,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ2-D-02-2,PSJ2,D,02,2,Picking alcance medio,Amarillo
+PSJ2-D-02-3,PSJ2,D,02,3,Reserva / Pallet cerrado,Naranja
+PSJ2-D-02-4,PSJ2,D,02,4,Reserva superior / Baja rotacion,Azul/Rojo
+PSJ2-D-03-1,PSJ2,D,03,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ2-D-03-2,PSJ2,D,03,2,Picking alcance medio,Amarillo
+PSJ2-D-03-3,PSJ2,D,03,3,Reserva / Pallet cerrado,Naranja
+PSJ2-D-03-4,PSJ2,D,03,4,Reserva superior / Baja rotacion,Azul/Rojo
+PSJ2-D-04-1,PSJ2,D,04,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ2-D-04-2,PSJ2,D,04,2,Picking alcance medio,Amarillo
+PSJ2-D-04-3,PSJ2,D,04,3,Reserva / Pallet cerrado,Naranja
+PSJ2-D-04-4,PSJ2,D,04,4,Reserva superior / Baja rotacion,Azul/Rojo
+PSJ2-D-05-1,PSJ2,D,05,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ2-D-05-2,PSJ2,D,05,2,Picking alcance medio,Amarillo
+PSJ2-D-05-3,PSJ2,D,05,3,Reserva / Pallet cerrado,Naranja
+PSJ2-D-05-4,PSJ2,D,05,4,Reserva superior / Baja rotacion,Azul/Rojo
+PSJ3-I-01-1,PSJ3,I,01,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ3-I-01-2,PSJ3,I,01,2,Picking alcance medio,Amarillo
+PSJ3-I-01-3,PSJ3,I,01,3,Reserva / Pallet cerrado,Naranja
+PSJ3-I-01-4,PSJ3,I,01,4,Reserva superior / Baja rotacion,Azul/Rojo
+PSJ3-I-02-1,PSJ3,I,02,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ3-I-02-2,PSJ3,I,02,2,Picking alcance medio,Amarillo
+PSJ3-I-02-3,PSJ3,I,02,3,Reserva / Pallet cerrado,Naranja
+PSJ3-I-02-4,PSJ3,I,02,4,Reserva superior / Baja rotacion,Azul/Rojo
+PSJ3-I-03-1,PSJ3,I,03,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ3-I-03-2,PSJ3,I,03,2,Picking alcance medio,Amarillo
+PSJ3-I-03-3,PSJ3,I,03,3,Reserva / Pallet cerrado,Naranja
+PSJ3-I-03-4,PSJ3,I,03,4,Reserva superior / Baja rotacion,Azul/Rojo
+PSJ3-I-04-1,PSJ3,I,04,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ3-I-04-2,PSJ3,I,04,2,Picking alcance medio,Amarillo
+PSJ3-I-04-3,PSJ3,I,04,3,Reserva / Pallet cerrado,Naranja
+PSJ3-I-04-4,PSJ3,I,04,4,Reserva superior / Baja rotacion,Azul/Rojo
+PSJ3-I-05-1,PSJ3,I,05,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ3-I-05-2,PSJ3,I,05,2,Picking alcance medio,Amarillo
+PSJ3-I-05-3,PSJ3,I,05,3,Reserva / Pallet cerrado,Naranja
+PSJ3-I-05-4,PSJ3,I,05,4,Reserva superior / Baja rotacion,Azul/Rojo
+PSJ3-D-01-1,PSJ3,D,01,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ3-D-01-2,PSJ3,D,01,2,Picking alcance medio,Amarillo
+PSJ3-D-01-3,PSJ3,D,01,3,Reserva / Pallet cerrado,Naranja
+PSJ3-D-01-4,PSJ3,D,01,4,Reserva superior / Baja rotacion,Azul/Rojo
+PSJ3-D-02-1,PSJ3,D,02,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ3-D-02-2,PSJ3,D,02,2,Picking alcance medio,Amarillo
+PSJ3-D-02-3,PSJ3,D,02,3,Reserva / Pallet cerrado,Naranja
+PSJ3-D-02-4,PSJ3,D,02,4,Reserva superior / Baja rotacion,Azul/Rojo
+PSJ3-D-03-1,PSJ3,D,03,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ3-D-03-2,PSJ3,D,03,2,Picking alcance medio,Amarillo
+PSJ3-D-03-3,PSJ3,D,03,3,Reserva / Pallet cerrado,Naranja
+PSJ3-D-03-4,PSJ3,D,03,4,Reserva superior / Baja rotacion,Azul/Rojo
+PSJ3-D-04-1,PSJ3,D,04,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ3-D-04-2,PSJ3,D,04,2,Picking alcance medio,Amarillo
+PSJ3-D-04-3,PSJ3,D,04,3,Reserva / Pallet cerrado,Naranja
+PSJ3-D-04-4,PSJ3,D,04,4,Reserva superior / Baja rotacion,Azul/Rojo
+PSJ3-D-05-1,PSJ3,D,05,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ3-D-05-2,PSJ3,D,05,2,Picking alcance medio,Amarillo
+PSJ3-D-05-3,PSJ3,D,05,3,Reserva / Pallet cerrado,Naranja
+PSJ3-D-05-4,PSJ3,D,05,4,Reserva superior / Baja rotacion,Azul/Rojo
+PSJ4-I-01-1,PSJ4,I,01,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ4-I-01-2,PSJ4,I,01,2,Picking alcance medio,Amarillo
+PSJ4-I-01-3,PSJ4,I,01,3,Reserva / Pallet cerrado,Naranja
+PSJ4-I-01-4,PSJ4,I,01,4,Reserva superior / Baja rotacion,Azul/Rojo
+PSJ4-I-02-1,PSJ4,I,02,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ4-I-02-2,PSJ4,I,02,2,Picking alcance medio,Amarillo
+PSJ4-I-02-3,PSJ4,I,02,3,Reserva / Pallet cerrado,Naranja
+PSJ4-I-02-4,PSJ4,I,02,4,Reserva superior / Baja rotacion,Azul/Rojo
+PSJ4-I-03-1,PSJ4,I,03,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ4-I-03-2,PSJ4,I,03,2,Picking alcance medio,Amarillo
+PSJ4-I-03-3,PSJ4,I,03,3,Reserva / Pallet cerrado,Naranja
+PSJ4-I-03-4,PSJ4,I,03,4,Reserva superior / Baja rotacion,Azul/Rojo
+PSJ4-I-04-1,PSJ4,I,04,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ4-I-04-2,PSJ4,I,04,2,Picking alcance medio,Amarillo
+PSJ4-I-04-3,PSJ4,I,04,3,Reserva / Pallet cerrado,Naranja
+PSJ4-I-04-4,PSJ4,I,04,4,Reserva superior / Baja rotacion,Azul/Rojo
+PSJ4-I-05-1,PSJ4,I,05,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ4-I-05-2,PSJ4,I,05,2,Picking alcance medio,Amarillo
+PSJ4-I-05-3,PSJ4,I,05,3,Reserva / Pallet cerrado,Naranja
+PSJ4-I-05-4,PSJ4,I,05,4,Reserva superior / Baja rotacion,Azul/Rojo
+PSJ4-D-01-1,PSJ4,D,01,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ4-D-01-2,PSJ4,D,01,2,Picking alcance medio,Amarillo
+PSJ4-D-01-3,PSJ4,D,01,3,Reserva / Pallet cerrado,Naranja
+PSJ4-D-02-1,PSJ4,D,02,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ4-D-02-2,PSJ4,D,02,2,Picking alcance medio,Amarillo
+PSJ4-D-02-3,PSJ4,D,02,3,Reserva / Pallet cerrado,Naranja
+PSJ4-D-03-1,PSJ4,D,03,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ4-D-03-2,PSJ4,D,03,2,Picking alcance medio,Amarillo
+PSJ4-D-03-3,PSJ4,D,03,3,Reserva / Pallet cerrado,Naranja
+PSJ4-D-04-1,PSJ4,D,04,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ4-D-04-2,PSJ4,D,04,2,Picking alcance medio,Amarillo
+PSJ4-D-04-3,PSJ4,D,04,3,Reserva / Pallet cerrado,Naranja
+PSJ4-D-05-1,PSJ4,D,05,1,Picking / Piso (Alta rotacion / IBC / Bidones),Verde
+PSJ4-D-05-2,PSJ4,D,05,2,Picking alcance medio,Amarillo
+PSJ4-D-05-3,PSJ4,D,05,3,Reserva / Pallet cerrado,Naranja
